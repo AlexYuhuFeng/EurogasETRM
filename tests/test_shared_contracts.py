@@ -2,7 +2,8 @@
 
 ``contracts/`` holds a pinned copy of the files Eurogas Nexus publishes (copied from
 Eurogas-Nexus ``contracts/``): the machine-readable contract of ``etrm.bookings.v1`` and
-``etrm.market_access.v1`` and one invented sample of each. Update the copies and the hashes
+``etrm.market_access.v1``, ``etrm.carbon_deals.v1`` and ``etrm.carbon_marks.v1``,
+and one invented sample of each. Update the copies and the hashes
 below together with the Nexus ``tests/contract/test_shared_file_contracts.py`` pins.
 """
 
@@ -35,6 +36,18 @@ PINNED_SHA256 = {
     ),
     "etrm.bookings.v1.sample.csv": (
         "a477c1d32d2e05c5326bff7121b74e7808a543e1266991223b4f6a37b131b39d"
+    ),
+    "etrm.carbon_deals.v1.json": (
+        "1d3dd81b3366a599fdc372dcba9e448bec4ab16d776b4ef08850ac4890bd9b46"
+    ),
+    "etrm.carbon_deals.v1.sample.csv": (
+        "f56ab10eddf05d6f208bbd9abba111660372e2a845d012e29b247d8aab4da746"
+    ),
+    "etrm.carbon_marks.v1.json": (
+        "b85b3f372501ccff220cb8efa511dd3a3b513e05acdf2f024960880d16a6a868"
+    ),
+    "etrm.carbon_marks.v1.sample.csv": (
+        "1c9efc3d9208202667c49d91439f62c8c1f341080830825387926a4c2d3c9213"
     ),
     "etrm.market_access.v1.json": (
         "040109495f7615796d6d90cb984a603a273d3dbcfdc539026733a76ff6cec658"
